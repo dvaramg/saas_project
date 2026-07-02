@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2f1e9fb3-0c78-4148-b8ca-b6e728fa36b7" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/s12.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.5799320178712065E-65" />
+      <entry key="MS500" value="1.3981743759320965E-13" />
+      <entry key="S2" value="0.0010170512202255198" />
+      <entry key="S5" value="0.12446166211234452" />
+      <entry key="S10" value="0.7492245368522429" />
+      <entry key="S30" value="4.144460736622532" />
+      <entry key="S60" value="8.11858693385877" />
+      <entry key="M2" value="12.249841407009717" />
+      <entry key="M5" value="18.03250715334267" />
+      <entry key="M10" value="30.59545816099623" />
+      <entry key="M15" value="44.21134652732743" />
+      <entry key="M30" value="72.35577459275386" />
+      <entry key="H1" value="96.57997483510937" />
+      <entry key="H2" value="112.60431846488449" />
+      <entry key="H4" value="121.83846069456324" />
+      <entry key="D1" value="130.23806672411828" />
+      <entry key="W1" value="131.74656758210315" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000004344773" />
+      <entry key="S2" value="1.004577679258349" />
+      <entry key="S5" value="1.1266311826834814" />
+      <entry key="S10" value="1.4442884971278693" />
+      <entry key="S30" value="2.1683845251806186" />
+      <entry key="S60" value="2.521286539902176" />
+      <entry key="M2" value="2.742181839677361" />
+      <entry key="M5" value="2.9049031697062713" />
+      <entry key="M10" value="3.1056387065081097" />
+      <entry key="M15" value="3.335307970345943" />
+      <entry key="M30" value="3.8441462462092475" />
+      <entry key="H1" value="4.3042212714874415" />
+      <entry key="H2" value="4.616154408074918" />
+      <entry key="H4" value="4.798119487962216" />
+      <entry key="D1" value="4.964879456625962" />
+      <entry key="W1" value="4.994945440492307" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.386616246528922E-6" />
+      <entry key="MS500" value="0.06735832156719952" />
+      <entry key="S2" value="0.5113878804800849" />
+      <entry key="S5" value="0.9508454745047602" />
+      <entry key="S10" value="1.9330155368358974" />
+      <entry key="S30" value="6.117523394717657" />
+      <entry key="S60" value="10.501948613875644" />
+      <entry key="M2" value="14.906261116780122" />
+      <entry key="M5" value="20.89662174662225" />
+      <entry key="M10" value="33.67658905201002" />
+      <entry key="M15" value="47.527781520510665" />
+      <entry key="M30" value="76.18806974081252" />
+      <entry key="H1" value="100.87728668831063" />
+      <entry key="H2" value="117.2167015914387" />
+      <entry key="H4" value="126.63460458552366" />
+      <entry key="D1" value="135.2026033930867" />
+      <entry key="W1" value="136.74146370758547" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FvxFKd3J09CaQ0NkpkzsbI58jU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="s12" type="Python.DjangoServer" factoryName="Django server">
+      <module name="s12" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-245168a56dbd-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.25134.203" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="2f1e9fb3-0c78-4148-b8ca-b6e728fa36b7" name="更改" comment="" />
+      <created>1782969238081</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782969238081</updated>
+      <workItem from="1782969239089" duration="67000" />
+      <workItem from="1782969322048" duration="2417000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
